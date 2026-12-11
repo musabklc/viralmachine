@@ -1,0 +1,9 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="referrer" content="no-referrer"><title>Weiterleitung · VIRALMACHINE</title></head>
+<body style="background:#0e0e12;color:#e8e8ea;font:16px system-ui;padding:40px">
+<p>Weiterleitung zum VIRALMACHINE-Dashboard…</p>
+<script>
+// OAuth hand-off for local development: TikTok does not accept localhost redirect URIs.
+// The dashboard checks state + PKCE, so the code is useless to anyone else.
+location.replace("http://localhost:3000/api/oauth/tiktok/callback" + location.search);
+</script>
+</body></html>
