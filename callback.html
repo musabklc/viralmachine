@@ -4,6 +4,6 @@
 <script>
 // OAuth hand-off for local development: TikTok does not accept localhost redirect URIs.
 // The dashboard checks state + PKCE, so the code is useless to anyone else.
-location.replace("http://localhost:3000/api/oauth/tiktok/callback" + location.search);
+location.replace("http://localhost:3200/api/oauth/tiktok/callback" + location.search);
 </script>
 </body></html>
